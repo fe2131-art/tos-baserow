@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Baserow TOS 7 Docker application.
+# File name MUST be: baserow.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow 是一款为 TerraMaster NAS 打造的开源无代码数据库平台。您可以在 Web 界面中创建数据库、表格与视图，与团队协作并自动执行工作流。基于 Baserow 官方 Docker 镜像打包（MIT 许可证，开源版）。首次运行时，请在 Web 界面中注册以创建管理员账号，第一个账号即为管理员。没有默认密码。高级版与企业版功能在生产环境中使用需要 Baserow 订阅。所有数据均保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。 创建账号后，请在“管理 → 设置”中关闭新用户注册，以免他人注册。"
+
+[zh-hk]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow 是一款為 TerraMaster NAS 打造的開源無程式碼資料庫平台。您可以在網頁介面中建立資料庫、表格與檢視，與團隊協作並自動執行工作流程。基於 Baserow 官方 Docker 映像打包（MIT 授權，開源版）。首次運行時，請在網頁介面中註冊以建立管理員帳號，第一個帳號即為管理員。沒有預設密碼。進階版與企業版功能在生產環境中使用需要 Baserow 訂閱。所有資料均儲存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。 建立帳號後，請在「管理 → 設定」中關閉新用戶註冊，以免他人註冊。"
+
+[en-us]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow is an open-source no-code database platform for your TerraMaster NAS. Build databases, tables and views, collaborate with your team and automate workflows, all from the web UI. Packaged from the official Baserow Docker image (MIT License, open source edition). On first run, create your administrator account by signing up in the web UI — the first account is the admin. There is no default password. Premium and enterprise features need a Baserow subscription for production use. All data is stored in the TOS data folder, so back it up with the rest of your NAS data. After creating your account, switch off new sign-ups in Admin → Settings so no one else can register."
+
+[ko-kr]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow는 TerraMaster NAS를 위한 오픈소스 노코드 데이터베이스 플랫폼입니다. 웹 UI에서 데이터베이스, 테이블, 뷰를 만들고 팀과 협업하며 워크플로를 자동화하세요. 공식 Baserow Docker 이미지(MIT 라이선스, 오픈소스 에디션)를 기반으로 패키징되었습니다. 첫 실행 시 웹 UI에서 가입하여 관리자 계정을 만드세요. 첫 번째 계정이 관리자입니다. 기본 비밀번호는 없습니다. 프리미엄 및 엔터프라이즈 기능은 프로덕션에서 사용하려면 Baserow 구독이 필요합니다. 모든 데이터는 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하세요. 계정을 만든 뒤에는 관리 → 설정에서 신규 가입을 꺼서 다른 사람이 가입하지 못하게 하세요."
+
+[ja-jp]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow は TerraMaster NAS 向けのオープンソースのノーコードデータベースプラットフォームです。Web UI からデータベース・テーブル・ビューを作成し、チームと共同作業してワークフローを自動化できます。公式 Baserow Docker イメージ（MIT License、オープンソース版）を基にパッケージ化しました。初回起動時は Web UI でサインアップして管理者アカウントを作成してください。最初の アカウントが管理者になります。既定のパスワードはありません。プレミアム版とエンタープライズ版の機能は、本番環境で使うには Baserow のサブスクリプションが必要です。すべてのデータは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。 アカウント作成後は「管理 → 設定」で新規登録をオフにし、他人が登録できないようにしてください。"
+
+[de-de]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow ist eine Open-Source-No-Code-Datenbankplattform für Ihr TerraMaster NAS. Erstellen Sie Datenbanken, Tabellen und Ansichten, arbeiten Sie mit Ihrem Team zusammen und automatisieren Sie Workflows – alles über die Weboberfläche. Paketiert aus dem offiziellen Baserow-Docker-Image (MIT-Lizenz, Open-Source-Edition). Legen Sie beim ersten Start Ihr Administratorkonto an, indem Sie sich in der Weboberfläche registrieren – das erste Konto ist der Administrator. Es gibt kein Standardpasswort. Premium- und Enterprise-Funktionen benötigen für den produktiven Einsatz ein Baserow-Abonnement. Alle Daten liegen im TOS-Datenordner, sichern Sie ihn also mit den übrigen NAS-Daten. Schalten Sie nach dem Anlegen Ihres Kontos neue Registrierungen unter Admin → Einstellungen ab, damit sich niemand sonst registrieren kann."
+
+[fr-fr]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow est une plateforme de base de données no-code open source pour votre NAS TerraMaster. Créez des bases de données, des tables et des vues, collaborez avec votre équipe et automatisez vos flux de travail, le tout depuis l'interface web. Package créé à partir de l'image Docker officielle Baserow (licence MIT, édition open source). Lors du premier lancement, créez votre compte administrateur en vous inscrivant dans l'interface web — le premier compte est l'administrateur. Il n'y a pas de mot de passe par défaut. Les fonctionnalités premium et entreprise nécessitent un abonnement Baserow pour une utilisation en production. Toutes les données sont stockées dans le dossier de données TOS, sauvegardez-le avec le reste des données du NAS. Après avoir créé votre compte, désactivez les nouvelles inscriptions dans Admin → Paramètres pour que personne d'autre ne puisse s'inscrire."
+
+[it-it]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow è una piattaforma di database no-code open source per il tuo NAS TerraMaster. Crea database, tabelle e viste, collabora con il tuo team e automatizza i flussi di lavoro, tutto dall'interfaccia web. Pacchetto basato sull'immagine Docker ufficiale di Baserow (licenza MIT, edizione open source). Al primo avvio, crea il tuo account amministratore registrandoti nell'interfaccia web: il primo account è l'amministratore. Non esiste una password predefinita. Le funzionalità premium ed enterprise richiedono un abbonamento Baserow per l'uso in produzione. Tutti i dati sono archiviati nella cartella dati TOS, quindi eseguine il backup insieme al resto dei dati del NAS. Dopo aver creato l'account, disattiva le nuove registrazioni in Amministrazione → Impostazioni, così nessun altro potrà registrarsi."
+
+[es-es]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow es una plataforma de bases de datos no-code de código abierto para tu NAS TerraMaster. Crea bases de datos, tablas y vistas, colabora con tu equipo y automatiza flujos de trabajo, todo desde la interfaz web. Empaquetado desde la imagen Docker oficial de Baserow (licencia MIT, edición de código abierto). En el primer inicio, crea tu cuenta de administrador registrándote en la interfaz web: la primera cuenta es la administradora. No hay contraseña predeterminada. Las funciones premium y empresariales necesitan una suscripción a Baserow para su uso en producción. Todos los datos se guardan en la carpeta de datos de TOS, así que haz una copia de seguridad junto con el resto de los datos del NAS. Después de crear tu cuenta, desactiva los nuevos registros en Admin → Ajustes para que nadie más pueda registrarse."
+
+[hu-hu]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "A Baserow egy nyílt forráskódú, kódolás nélküli adatbázis-platform TerraMaster NAS eszközökhöz. Hozzon létre adatbázisokat, táblákat és nézeteket, dolgozzon együtt csapatával és automatizálja munkafolyamatait a webes felületről. A hivatalos Baserow Docker-kép (MIT licenc, nyílt forráskódú kiadás) alapján csomagolva. Első indításkor regisztráljon a webes felületen rendszergazdai fiók létrehozásához – az első fiók a rendszergazda. Nincs alapértelmezett jelszó. A prémium és vállalati funkciók éles használatához Baserow-előfizetés szükséges. Minden adat a TOS adatmappában tárolódik, ezért a NAS többi adatával együtt készítsen róla biztonsági másolatot. Fiókja létrehozása után kapcsolja ki az új regisztrációkat a Kezelés → Beállítások menüben, hogy más ne regisztrálhasson."
+
+[pl-pl]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow to otwartoźródłowa platforma baz danych no-code dla Twojego NAS TerraMaster. Twórz bazy danych, tabele i widoki, współpracuj z zespołem i automatyzuj przepływy pracy — wszystko z interfejsu internetowego. Spakietowano na podstawie oficjalnego obrazu Docker Baserow (licencja MIT, edycja open source). Przy pierwszym uruchomieniu utwórz konto administratora, rejestrując się w interfejsie internetowym — pierwsze konto jest kontem administratora. Nie ma domyślnego hasła. Funkcje premium i enterprise wymagają subskrypcji Baserow do użytku produkcyjnego. Wszystkie dane są przechowywane w folderze danych TOS, więc twórz ich kopię zapasową razem z resztą danych NAS. Po utworzeniu konta wyłącz nowe rejestracje w Admin → Ustawienia, aby nikt inny nie mógł się zarejestrować."
+
+[tr-tr]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow, TerraMaster NAS'ınız için açık kaynaklı, kodsuz bir veritabanı platformudur. Veritabanları, tablolar ve görünümler oluşturun, ekibinizle işbirliği yapın ve iş akışlarını otomatikleştirin — hepsi web arayüzünden. Resmi Baserow Docker imajından paketlendi (MIT Lisansı, açık kaynak sürümü). İlk çalıştırmada, web arayüzünde kaydolerek yönetici hesabınızı oluşturun — ilk hesap yöneticidir. Varsayılan parola yoktur. Premium ve kurumsal özellikler, üretimde kullanım için Baserow aboneliği gerektirir. Tüm veriler TOS veri klasöründe saklanır, bu nedenle NAS'ın diğer verileriyle birlikte yedekleyin. Hesabınızı oluşturduktan sonra, başkalarının kaydolmasını önlemek için Yönetici → Ayarlar bölümünden yeni kayıtları kapatın."
+
+[ru-ru]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow — это платформа баз данных без кода с открытым исходным кодом для вашего NAS TerraMaster. Создавайте базы данных, таблицы и представления, сотрудничайте с командой и автоматизируйте рабочие процессы — всё через веб-интерфейс. Упаковано из официального Docker-образа Baserow (лицензия MIT, редакция с открытым исходным кодом). При первом запуске создайте учётную запись администратора, зарегистрировавшись в веб-интерфейсе — первая учётная запись становится администратором. Пароля по умолчанию нет. Премиум- и корпоративные функции требуют подписки Baserow для использования в production. Все данные хранятся в папке данных TOS, поэтому создавайте их резервную копию вместе с остальными данными NAS. Создав учётную запись, отключите новые регистрации в «Администрирование → Настройки», чтобы больше никто не мог зарегистрироваться."
+
+[pt-pt]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "O Baserow é uma plataforma de bases de dados no-code de código aberto para o seu NAS TerraMaster. Crie bases de dados, tabelas e vistas, colabore com a sua equipa e automatize fluxos de trabalho, tudo a partir da interface web. Empacotado a partir da imagem Docker oficial do Baserow (Licença MIT, edição de código aberto). Na primeira execução, crie a sua conta de administrador registando-se na interface web — a primeira conta é a de administrador. Não existe palavra-passe predefinida. As funcionalidades premium e empresariais necessitam de uma subscrição Baserow para uso em produção. Todos os dados são guardados na pasta de dados TOS, por isso faça cópias de segurança juntamente com os restantes dados do NAS. Depois de criar a sua conta, desative novos registos em Admin → Definições para que mais ninguém se possa registar."
+
+[cs-cz]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow je open-source no-code databázová platforma pro váš NAS TerraMaster. Vytvářejte databáze, tabulky a pohledy, spolupracujte s týmem a automatizujte pracovní postupy – vše z webového rozhraní. Zabaleno z oficiálního Docker obrazu Baserow (licence MIT, open-source edice). Při prvním spuštění si vytvořte účet správce registrací ve webovém rozhraní — první účet je správce. Neexistuje žádné výchozí heslo. Prémiové a podnikové funkce vyžadují pro produkční použití předplatné Baserow. Všechna data jsou uložena ve složce dat TOS, zálohujte je proto spolu s ostatními daty NAS. Po vytvoření účtu vypněte nové registrace v části Správa → Nastavení, aby se nemohl registrovat nikdo další."
+
+[da-dk]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow er en open source no-code-databaseplatform til din TerraMaster NAS. Byg databaser, tabeller og visninger, samarbejd med dit team og automatisér arbejdsgange – alt sammen fra webgrænsefladen. Pakket fra det officielle Baserow Docker-image (MIT-licens, open source-udgave). Ved første start skal du oprette din administratorkonto ved at tilmelde dig i webgrænsefladen — den første konto er administratoren. Der er ingen standardadgangskode. Premium- og enterprise-funktioner kræver et Baserow-abonnement til produktionsbrug. Alle data gemmes i TOS-datamappen, så tag backup af den sammen med resten af NAS-dataene. Når du har oprettet din konto, skal du slå nye tilmeldinger fra under Admin → Indstillinger, så ingen andre kan registrere sig."
+
+[nl-nl]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow is een open-source no-code-databaseplatform voor uw TerraMaster NAS. Bouw databases, tabellen en weergaven, werk samen met uw team en automatiseer workflows — allemaal vanuit de webinterface. Verpakt vanuit de officiële Baserow Docker-image (MIT-licentie, open-source-editie). Maak bij het eerste gebruik uw beheerdersaccount aan door u te registreren in de webinterface — het eerste account is de beheerder. Er is geen standaardwachtwoord. Premium- en enterprise-functies vereisen een Baserow-abonnement voor productiegebruik. Alle gegevens worden opgeslagen in de TOS-gegevensmap, maak er dus een back-up van samen met de rest van de NAS-gegevens. Schakel na het aanmaken van uw account nieuwe registraties uit onder Beheer → Instellingen, zodat niemand anders zich kan registreren."
+
+[nb-no]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow er en åpen kildekode no-code-databaseplattform for din TerraMaster NAS. Bygg databaser, tabeller og visninger, samarbeid med teamet ditt og automatiser arbeidsflyter – alt fra nettgrensesnittet. Pakket fra det offisielle Baserow Docker-bildet (MIT-lisens, åpen kildekode-utgave). Ved første oppstart oppretter du administratorkontoen din ved å registrere deg i nettgrensesnittet — den første kontoen er administratoren. Det finnes ikke noe standardpassord. Premium- og enterprise-funksjoner krever et Baserow-abonnement for produksjonsbruk. Alle data lagres i TOS-datamappen, så ta sikkerhetskopi av den sammen med resten av NAS-dataene. Etter å ha opprettet kontoen din, slår du av nye registreringer under Admin → Innstillinger slik at ingen andre kan registrere seg."
+
+[sv-se]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow är en databasplattform utan kod med öppen källkod för din TerraMaster NAS. Bygg databaser, tabeller och vyer, samarbeta med ditt team och automatisera arbetsflöden – allt från webbgränssnittet. Paketerad från den officiella Baserow Docker-avbildningen (MIT-licens, utgåva med öppen källkod). Vid första starten skapar du ditt administratörskonto genom att registrera dig i webbgränssnittet — det första kontot är administratören. Det finns inget standardlösenord. Premium- och företagsfunktioner kräver en Baserow-prenumeration för produktionsanvändning. All data lagras i TOS-datamappen, så säkerhetskopiera den tillsammans med resten av NAS-data. När du har skapat ditt konto stänger du av nya registreringar under Admin → Inställningar så att ingen annan kan registrera sig."
+
+[el-gr]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Το Baserow είναι μια πλατφόρμα βάσεων δεδομένων no-code ανοιχτού κώδικα για το TerraMaster NAS σας. Δημιουργήστε βάσεις δεδομένων, πίνακες και προβολές, συνεργαστείτε με την ομάδα σας και αυτοματοποιήστε ροές εργασίας — όλα από τη διεπαφή ιστού. Συσκευασμένο από την επίσημη εικόνα Docker του Baserow (Άδεια MIT, έκδοση ανοιχτού κώδικα). Κατά την πρώτη εκτέλεση, δημιουργήστε τον λογαριασμό διαχειριστή σας με εγγραφή στη διεπαφή ιστού — ο πρώτος λογαριασμός είναι ο διαχειριστής. Δεν υπάρχει προεπιλεγμένος κωδικός πρόσβασης. Οι premium και enterprise λειτουργίες απαιτούν συνδρομή Baserow για χρήση σε παραγωγή. Όλα τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων TOS, επομένως δημιουργήστε αντίγραφα ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS. Αφού δημιουργήσετε τον λογαριασμό σας, απενεργοποιήστε τις νέες εγγραφές στην ενότητα Διαχείριση → Ρυθμίσεις, ώστε να μην μπορεί να εγγραφεί κανείς άλλος."
+
+[ro-ro]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow este o platformă de baze de date no-code cu sursă deschisă pentru NAS-ul dvs. TerraMaster. Creați baze de date, tabele și vizualizări, colaborați cu echipa dvs. și automatizați fluxurile de lucru — totul din interfața web. Ambalat din imaginea Docker oficială Baserow (Licența MIT, ediția open source). La prima rulare, creați-vă contul de administrator înregistrându-vă în interfața web — primul cont este administratorul. Nu există o parolă implicită. Funcțiile premium și enterprise necesită un abonament Baserow pentru utilizare în producție. Toate datele sunt stocate în dosarul de date TOS, așa că faceți-le backup împreună cu restul datelor NAS. După ce vă creați contul, dezactivați înregistrările noi din Admin → Setări, pentru ca nimeni altcineva să nu se poată înregistra."
+
+[th-th]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow คือแพลตฟอร์มฐานข้อมูลแบบไม่ต้องเขียนโค้ดแบบโอเพนซอร์สสำหรับ TerraMaster NAS ของคุณ สร้างฐานข้อมูล ตาราง และมุมมอง ทำงานร่วมกับทีม และทำให้เวิร์กโฟลว์เป็นอัตโนมัติ ทั้งหมดจากเว็บ UI บรรจุจากอิมเมจ Docker อย่างเป็นทางการของ Baserow (สัญญาอนุญาต MIT รุ่นโอเพนซอร์ส) เมื่อใช้งานครั้งแรก ให้สร้างบัญชีผู้ดูแลระบบโดยลงทะเบียนในเว็บ UI — บัญชีแรกคือผู้ดูแลระบบ ไม่มีรหัสผ่านเริ่มต้น ฟีเจอร์ระดับพรีเมียมและระดับองค์กรต้องสมัครสมาชิก Baserow สำหรับการใช้งานจริง ข้อมูลทั้งหมดจัดเก็บในโฟลเดอร์ข้อมูล TOS ดังนั้นโปรดสำรองข้อมูลพร้อมกับข้อมูลอื่น ๆ ของ NAS หลังจากสร้างบัญชีแล้ว ให้ปิดการลงทะเบียนใหม่ใน ผู้ดูแลระบบ → การตั้งค่า เพื่อไม่ให้ผู้อื่นลงทะเบียนได้"
+
+[vi-vn]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow là nền tảng cơ sở dữ liệu no-code mã nguồn mở cho NAS TerraMaster của bạn. Xây dựng cơ sở dữ liệu, bảng và chế độ xem, cộng tác với nhóm của bạn và tự động hóa quy trình làm việc — tất cả từ giao diện web. Được đóng gói từ image Docker chính thức của Baserow (Giấy phép MIT, phiên bản mã nguồn mở). Khi chạy lần đầu, hãy tạo tài khoản quản trị viên bằng cách đăng ký trong giao diện web — tài khoản đầu tiên là quản trị viên. Không có mật khẩu mặc định. Các tính năng premium và doanh nghiệp cần đăng ký Baserow để sử dụng trong môi trường production. Mọi dữ liệu được lưu trong thư mục dữ liệu TOS, vì vậy hãy sao lưu cùng với phần còn lại của dữ liệu NAS. Sau khi tạo tài khoản, hãy tắt đăng ký mới trong Quản trị → Cài đặt để không ai khác có thể đăng ký."
+
+[id-id]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow adalah platform basis data no-code sumber terbuka untuk NAS TerraMaster Anda. Bangun basis data, tabel, dan tampilan, berkolaborasi dengan tim Anda, dan otomatiskan alur kerja — semuanya dari UI web. Dikemas dari image Docker resmi Baserow (Lisensi MIT, edisi sumber terbuka). Saat pertama kali dijalankan, buat akun administrator Anda dengan mendaftar di UI web — akun pertama adalah admin. Tidak ada kata sandi default. Fitur premium dan enterprise memerlukan langganan Baserow untuk penggunaan produksi. Semua data disimpan di folder data TOS, jadi cadangkan bersama data NAS lainnya. Setelah membuat akun, matikan pendaftaran baru di Admin → Pengaturan agar tidak ada orang lain yang bisa mendaftar."
+
+[ar-sa]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow عبارة عن منصة قواعد بيانات بدون كود ومفتوحة المصدر لجهاز TerraMaster NAS الخاص بك. أنشئ قواعد البيانات والجداول وطرق العرض، وتعاون مع فريقك، وأتمت سير العمل — كل ذلك من واجهة الويب. تم تجميعه من صورة Docker الرسمية لـ Baserow (رخصة MIT، إصدار مفتوح المصدر). عند التشغيل لأول مرة، أنشئ حساب المسؤول الخاص بك عن طريق التسجيل في واجهة الويب — الحساب الأول هو المسؤول. لا توجد كلمة مرور افتراضية. تتطلب ميزات Premium وEnterprise اشتراك Baserow للاستخدام في الإنتاج. يتم تخزين جميع البيانات في مجلد بيانات TOS، لذا احتفظ بنسخة احتياطية منها مع بقية بيانات NAS. بعد إنشاء حسابك، أوقف التسجيلات الجديدة في المشرف ← الإعدادات حتى لا يتمكن أي شخص آخر من التسجيل."
+
+[he-il]
+name = "Baserow"
+auth = "__PUBLISHER__"
+descript = "Baserow היא פלטפורמת מסדי נתונים ללא קוד בקוד פתוח עבור ה-NAS TerraMaster שלך. בנה מסדי נתונים, טבלאות ותצוגות, שתף פעולה עם הצוות שלך והפוך תהליכי עבודה לאוטומטיים — הכל מממשק האינטרנט. נארז מתמונת ה-Docker הרשמית של Baserow (רישיון MIT, מהדורת קוד פתוח). בהפעלה הראשונה, צור את חשבון המנהל שלך על ידי הרשמה בממשק האינטרנט — החשבון הראשון הוא המנהל. אין סיסמת ברירת מחדל. תכונות פרימיום וארגוניות דורשות מנוי Baserow לשימוש בייצור. כל הנתונים נשמרים בתיקיית הנתונים של TOS, לכן גבה אותם יחד עם שאר נתוני ה-NAS. לאחר יצירת החשבון, כבה הרשמות חדשות ב-מנהל ← הגדרות כדי שאף אחד אחר לא יוכל להירשם."

@@ -1,0 +1,63 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    image: baserow/baserow:3.0.0
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # All server state lives under /baserow/data (DATA_DIR in
+      # the image env): the embedded PostgreSQL data, media
+      # files, backups and plugins. The all-in-one entrypoint
+      # (/baserow.sh start) creates the layout on first start
+      # and runs the database migrations, so only this path is
+      # mounted. An empty data folder is safe: the server
+      # creates its database on first start. Back this folder
+      # up with the rest of the NAS data.
+      - /Volume1/DockerAppData/__APP_ID__/data:/baserow/data
+    # Web UI only (port 80 inside the container). The image
+    # also exposes 25/tcp (the bundled inbound-mail receiver),
+    # but only the web port is mapped (single-port policy,
+    # same as the other apps).
+    ports:
+      - "18119:80"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No user: field — the image declares no User, and the
+    # all-in-one entrypoint (/baserow.sh) is designed to start
+    # as root: it starts the embedded PostgreSQL and Redis
+    # and the backend / celery / web-frontend services. The
+    # image sets DOCKER_USER=baserow_docker_user for the
+    # services it spawns. Forcing a user: would break the
+    # entrypoint's assumptions (same reasoning as Gogs #39 /
+    # Duplicati #38: leave the image's own user alone).
+    # No command: override — the image's own Entrypoint +
+    # Cmd (/baserow.sh start) boots the server as-is
+    # (verified live: the web UI answers 200, signup creates
+    # the admin account, restart persistence — see the
+    # research file).
+    # No credentials are packaged: on first run the user
+    # creates the administrator account by signing up in the
+    # web UI (the first account is the admin). There is no
+    # default password (disclosed in all 26 languages). No
+    # token or credential is baked in.
+    healthcheck:
+      # The image ships its own HEALTHCHECK (bash
+      # /baserow/backend/docker/docker-entrypoint.sh
+      # backend-healthcheck, which curls
+      # http://localhost:$BASEROW_BACKEND_PORT/api/_health/);
+      # the compose repeats the same probe (the draw.io #35
+      # pattern). Baserow is a heavy app (embedded PostgreSQL
+      # + Redis + Django backend + Celery + Nuxt frontend), so
+      # the start period is 180s: first boot runs database
+      # migrations and can take a few minutes.
+      test: ["CMD", "/bin/bash", "/baserow/backend/docker/docker-entrypoint.sh", "backend-healthcheck"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 180s
+
+x-app-meta:
+  web:
+    port: 18119
+    protocol: http
